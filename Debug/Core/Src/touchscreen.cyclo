@@ -1,0 +1,11 @@
+../Core/Src/touchscreen.c:110:6:FlappyBird	16
+../Core/Src/touchscreen.c:210:13:GameInit	1
+../Core/Src/touchscreen.c:221:13:DrawScore	1
+../Core/Src/touchscreen.c:230:13:DrawGameOverScreen	1
+../Core/Src/touchscreen.c:239:13:DrawStartScreen	1
+../Core/Src/touchscreen.c:250:13:SpawnPipe	1
+../Core/Src/touchscreen.c:255:13:DrawPipe	3
+../Core/Src/touchscreen.c:273:13:UpdatePipes	10
+../Core/Src/touchscreen.c:303:13:CollisionDetection	3
+../Core/Src/touchscreen.c:321:12:CircleRectIntersect	3
+../Core/Src/touchscreen.c:338:19:clampi	2
